@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blooming Oasis | About Us</title>
+
+    <!-- TAILWIND CSS v4 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- BOOTSTRAP ICONS (icons only) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- THEME START -->
+    <style type="text/tailwindcss">
+        @theme {
+      --color-oasis-dark: #1b4332;
+      --color-oasis-green: #2d6a4f;
+      --color-oasis-light: #d8f3dc;
+      --color-oasis-cream: #fbf7ef;
+      --color-oasis-accent: #d9734e;
+      --color-oasis-text: #1f2d26;
+      --font-heading: "Playfair Display", serif;
+      --font-body: "Poppins", sans-serif;
+    }
+  </style>
+    <!-- THEME END -->
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-body bg-oasis-cream text-oasis-text">
+
+    <!-- HEADER START -->
+    <header>
+
+        <!-- TOP BAR START -->
+        <div class="bg-oasis-green text-oasis-cream text-sm">
+            <div class="max-w-6xl mx-auto px-4 py-2 flex flex-col sm:flex-row justify-between items-center gap-1">
+                <span><i class="bi bi-flower2"></i> Bringing nature indoors</span>
+                <span><i class="bi bi-clock"></i> <span id="current-datetime"></span></span>
+            </div>
+        </div>
+        <!-- TOP BAR END -->
+
+        <!-- LOGO BAR START -->
+        <div class="bg-oasis-cream">
+            <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-center md:justify-start">
+                <a href="index.html" class="flex items-center gap-2 text-oasis-dark">
+                    <i class="bi bi-flower1 text-3xl text-oasis-accent"></i>
+                    <span class="font-heading text-3xl font-bold">Blooming Oasis</span>
+                </a>
+            </div>
+        </div>
+        <!-- LOGO BAR END -->
+
+        <!-- NAVBAR START (full width) -->
+        <nav class="bg-oasis-dark text-oasis-cream">
+
+            <!-- Mobile menu button (visible only on small screens) -->
+            <div class="md:hidden flex justify-between items-center px-4 py-3">
+                <span class="font-medium">Menu</span>
+                <button id="menu-btn" type="button" class="text-2xl" aria-label="Toggle menu">
+                    <i id="menu-icon" class="bi bi-list"></i>
+                </button>
+            </div>
+
+            <!-- Menu links -->
+            <ul id="menu" class="hidden md:flex w-full">
+                <li class="md:flex-1">
+                    <a href="index.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">Home</a>
+                </li>
+                <li class="md:flex-1">
+                    <a href="product.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">Product</a>
+                </li>
+                <li class="md:flex-1">
+                    <a href="about.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">About
+                        Us</a>
+                </li>
+                <li class="md:flex-1">
+                    <a href="contact.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">Contact
+                        Us</a>
+                </li>
+            </ul>
+        </nav>
+        <!-- NAVBAR END -->
+
+    </header>
+    <!-- HEADER END -->
+
+
+    <!-- MAIN CONTENT START -->
+    <main>
+
+        <!-- PAGE BANNER START -->
+        <section class="bg-oasis-light py-14 text-center px-4">
+            <h1 class="font-heading text-4xl md:text-5xl font-bold text-oasis-dark">About Blooming Oasis</h1>
+            <p class="mt-3 text-lg">The people and the passion behind every plant.</p>
+        </section>
+        <!-- PAGE BANNER END -->
+
+        <!-- PHASE 4 SECTIONS START HERE -->
+        <!-- FOUNDERS STORY SECTION START -->
+        <section class="py-16 px-4">
+            <div class="max-w-6xl mx-auto grid gap-10 md:grid-cols-2 items-center">
+
+                <!-- Replace this placeholder with a photo of the founders -->
+                <img src="https://Placehold.co/600x450/52b788/1b4332?text=Our+Founders" alt="Founders of Blooming Oasis"
+                    class="rounded-2xl shadow-lg w-full">
+
+                <div>
+                    <p class="text-oasis-accent font-semibold uppercase tracking-wide text-sm mb-2">Our Story</p>
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">It all began with one
+                        windowsill
+                    </h2>
+                    <p class="mt-4 leading-relaxed">Blooming Oasis was started by two friends who could not stop
+                        bringing plants
+                        home. What began as a few pots on a sunny windowsill slowly turned into a small greenhouse, and
+                        then
+                        into a shop shared with plant lovers everywhere.</p>
+                    <p class="mt-3 leading-relaxed">We believe a home feels calmer, fresher and happier with living
+                        green things
+                        in it. That belief shapes every plant we grow and every tip we share.</p>
+
+                    <!-- MISSION BOX START -->
+                    <div class="mt-6 bg-oasis-light border-l-4 border-oasis-accent rounded-lg p-5">
+                        <h3 class="font-heading text-xl font-bold text-oasis-dark"><i
+                                class="bi bi-bullseye text-oasis-accent"></i> Our Mission</h3>
+                        <p class="mt-2 text-sm leading-relaxed">To bring nature indoors and make it easy for everyone,
+                            from
+                            first-time plant parents to experts, to enjoy healthy, thriving plants.</p>
+                    </div>
+                    <!-- MISSION BOX END -->
+                </div>
+            </div>
+        </section>
+        <!-- FOUNDERS STORY SECTION END -->
+
+
+        <!-- SOURCING PRACTICES SECTION START -->
+        <section class="bg-oasis-dark text-oasis-cream py-16 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold">How We Source Responsibly</h2>
+                    <p class="mt-2">Good for your home, and good for the planet.</p>
+                </div>
+
+                <div class="grid gap-6 md:grid-cols-3">
+
+                    <!-- SOURCING CARD 1 START -->
+                    <div class="bg-oasis-green rounded-2xl p-6">
+                        <i class="bi bi-box2-heart text-4xl text-oasis-light"></i>
+                        <h3 class="font-heading text-xl font-bold mt-3">Eco-Friendly Packaging</h3>
+                        <p class="text-sm mt-2 leading-relaxed">Every order ships in recycled cardboard and paper
+                            padding. We
+                            never use plastic bubble wrap or foam.</p>
+                    </div>
+                    <!-- SOURCING CARD 1 END -->
+
+                    <!-- SOURCING CARD 2 START -->
+                    <div class="bg-oasis-green rounded-2xl p-6">
+                        <i class="bi bi-flower3 text-4xl text-oasis-light"></i>
+                        <h3 class="font-heading text-xl font-bold mt-3">Responsible Cultivation</h3>
+                        <p class="text-sm mt-2 leading-relaxed">Our plants are nursery-grown from cuttings and seeds. We
+                            never
+                            take plants from the wild.</p>
+                    </div>
+                    <!-- SOURCING CARD 2 END -->
+
+                    <!-- SOURCING CARD 3 START -->
+                    <div class="bg-oasis-green rounded-2xl p-6">
+                        <i class="bi bi-droplet-half text-4xl text-oasis-light"></i>
+                        <h3 class="font-heading text-xl font-bold mt-3">Water-Wise Growing</h3>
+                        <p class="text-sm mt-2 leading-relaxed">We collect rainwater in our greenhouse and use organic,
+                            peat-free soil mixes wherever possible.</p>
+                    </div>
+                    <!-- SOURCING CARD 3 END -->
+
+                </div>
+            </div>
+        </section>
+        <!-- SOURCING PRACTICES SECTION END -->
+
+
+        <!-- TEAM SECTION START -->
+        <section class="py-16 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">Meet the Plant Enthusiasts
+                    </h2>
+                    <p class="mt-2">The friendly people behind Blooming Oasis.</p>
+                </div>
+
+                <!-- TEAM LIST START -->
+                <!-- This list is styled only by css/style.css (no Tailwind classes), see the TEAM LIST STYLES section -->
+                <ul class="team-list">
+
+                    <!-- TEAM MEMBER 1 START -->
+                    <li>
+                        <!-- Replace this placeholder with a real photo -->
+                        <img src="https://Placehold.co/200x200/2d6a4f/ffffff?text=Ayesha" alt="Ayesha Rahman">
+                        <h3>Ayesha Rahman</h3>
+                        <span>Co-Founder and Head Grower</span>
+                        <p>Ayesha has loved plants since childhood. She leads our greenhouse and makes sure every plant
+                            is
+                            healthy before it ships.</p>
+                    </li>
+                    <!-- TEAM MEMBER 1 END -->
+
+                    <!-- TEAM MEMBER 2 START -->
+                    <li>
+                        <img src="https://Placehold.co/200x200/40916c/ffffff?text=Imran" alt="Imran Hossain">
+                        <h3>Imran Hossain</h3>
+                        <span>Co-Founder and Designer</span>
+
+                        <!-- PHASE 4 SECTIONS END HERE -->
+
+    </main>
+    <!-- MAIN CONTENT END -->
+
+
+    <!-- FOOTER START -->
+    <footer class="bg-oasis-dark text-oasis-cream">
+        <div class="max-w-6xl mx-auto px-4 py-10 grid gap-8 md:grid-cols-3">
+
+            <!-- Footer brand -->
+            <div>
+                <h3 class="font-heading text-2xl font-bold mb-3"><i class="bi bi-flower1 text-oasis-accent"></i>
+                    Blooming Oasis</h3>
+                <p class="text-sm leading-relaxed">We help you bring the calm of nature into your home with healthy,
+                    ethically grown plants.</p>
+            </div>
+
+            <!-- Footer quick links -->
+            <div>
+                <h3 class="font-heading text-xl font-bold mb-3">Quick Links</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-oasis-accent">Home</a></li>
+                    <li><a href="product.html" class="hover:text-oasis-accent">Product</a></li>
+                    <li><a href="about.html" class="hover:text-oasis-accent">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-oasis-accent">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer contact info -->
+            <div>
+                <h3 class="font-heading text-xl font-bold mb-3">Get in Touch</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="bi bi-envelope"></i> hello@bloomingoasis.com</li>
+                    <li><i class="bi bi-telephone"></i> +880 1234 567 890</li>
+                    <li><i class="bi bi-geo-alt"></i> 12 Green Lane, Dhaka</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-t border-oasis-green text-center text-sm py-4">
+            &copy; 2026 Blooming Oasis. All rights reserved.
+        </div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <!-- EXTERNAL JAVASCRIPT -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

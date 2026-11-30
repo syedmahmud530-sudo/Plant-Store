@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blooming Oasis | Home</title>
+
+    <!-- TAILWIND CSS v4 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- BOOTSTRAP ICONS (icons only) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- THEME START -->
+    <style type="text/tailwindcss">
+        @theme {
+      --color-oasis-dark: #1b4332;
+      --color-oasis-green: #2d6a4f;
+      --color-oasis-light: #d8f3dc;
+      --color-oasis-cream: #fbf7ef;
+      --color-oasis-accent: #d9734e;
+      --color-oasis-text: #1f2d26;
+      --font-heading: "Playfair Display", serif;
+      --font-body: "Poppins", sans-serif;
+    }
+  </style>
+    <!-- THEME END -->
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-body bg-oasis-cream text-oasis-text">
+
+    <!-- HEADER START -->
+    <header>
+
+        <!-- TOP BAR START -->
+        <div class="bg-oasis-green text-oasis-cream text-sm">
+            <div class="max-w-6xl mx-auto px-4 py-2 flex flex-col sm:flex-row justify-between items-center gap-1">
+                <span><i class="bi bi-flower2"></i> Bringing nature indoors</span>
+                <span><i class="bi bi-clock"></i> <span id="current-datetime"></span></span>
+            </div>
+        </div>
+        <!-- TOP BAR END -->
+
+        <!-- LOGO BAR START -->
+        <div class="bg-oasis-cream">
+            <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-center md:justify-start">
+                <a href="index.html" class="flex items-center gap-2 text-oasis-dark">
+                    <i class="bi bi-flower1 text-3xl text-oasis-accent"></i>
+                    <span class="font-heading text-3xl font-bold">Blooming Oasis</span>
+                </a>
+            </div>
+        </div>
+        <!-- LOGO BAR END -->
+
+        <!-- NAVBAR START (full width) -->
+        <nav class="bg-oasis-dark text-oasis-cream">
+
+            <!-- Mobile menu button (visible only on small screens) -->
+            <div class="md:hidden flex justify-between items-center px-4 py-3">
+                <span class="font-medium">Menu</span>
+                <button id="menu-btn" type="button" class="text-2xl" aria-label="Toggle menu">
+                    <i id="menu-icon" class="bi bi-list"></i>
+                </button>
+            </div>
+
+            <!-- Menu links -->
+            <ul id="menu" class="hidden md:flex w-full">
+                <li class="md:flex-1">
+                    <a href="index.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">Home</a>
+                </li>
+                <li class="md:flex-1">
+                    <a href="product.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">Product</a>
+                </li>
+                <li class="md:flex-1">
+                    <a href="about.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">About
+                        Us</a>
+                </li>
+                <li class="md:flex-1">
+                    <a href="contact.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">Contact
+                        Us</a>
+                </li>
+            </ul>
+        </nav>
+        <!-- NAVBAR END -->
+
+    </header>
+    <!-- HEADER END -->
+
+
+    <!-- MAIN CONTENT START -->
+    <main>
+
+        <!-- PHASE 2 SECTIONS START HERE -->
+        <!-- HERO SECTION START -->
+        <section class="bg-oasis-light">
+            <div class="max-w-6xl mx-auto px-4 py-14 grid gap-8 md:grid-cols-2 items-center">
+                <div>
+                    <p class="text-oasis-accent font-semibold uppercase tracking-wide text-sm mb-2">Houseplants for
+                        every home
+                    </p>
+                    <h1 class="font-heading text-4xl md:text-5xl font-bold text-oasis-dark leading-tight">Bring a little
+                        jungle
+                        into your living room</h1>
+                    <p class="mt-4 text-lg">Healthy, ethically grown plants delivered to your door, with friendly care
+                        advice
+                        every step of the way.</p>
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <a href="#quiz"
+                            class="bg-oasis-green text-white px-6 py-3 rounded-full font-medium hover:bg-oasis-dark transition">Find
+                            Your Plant</a>
+                        <a href="product.html"
+                            class="border-2 border-oasis-green text-oasis-green px-6 py-3 rounded-full font-medium hover:bg-oasis-green hover:text-white transition">Shop
+                            Monstera</a>
+                    </div>
+                </div>
+                <!-- Replace this placeholder with your own hero image -->
+                <img src="https://Placehold.co/600x450/2d6a4f/ffffff?text=Lush+Indoor+Jungle" alt="Lush indoor plants"
+                    class="rounded-2xl shadow-lg w-full">
+            </div>
+        </section>
+        <!-- HERO SECTION END -->
+
+
+        <!-- PLANT MATCHMAKER QUIZ START -->
+        <section id="quiz" class="py-16 px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">Plant Matchmaker</h2>
+                    <p class="mt-2">Answer three quick questions and we will find your perfect plant.</p>
+                </div>
+
+                <form id="quiz-form" class="bg-oasis-light rounded-2xl p-6 md:p-8 shadow">
+
+                    <div class="grid gap-8 md:grid-cols-3">
+
+                        <!-- QUESTION 1: SUNLIGHT START -->
+                        <fieldset>
+                            <legend class="font-semibold mb-3">1. How much sunlight does your space get?</legend>
+                            <div class="grid gap-2">
+                                <label
+                                    class="cursor-pointer border border-oasis-green/30 rounded-lg px-4 py-3 bg-white has-checked:bg-oasis-green has-checked:text-white">
+                                    <input type="radio" name="light" value="low" class="mr-2" required> Low light
+                                </label>
+                                <label
+                                    class="cursor-pointer border border-oasis-green/30 rounded-lg px-4 py-3 bg-white has-checked:bg-oasis-green has-checked:text-white">
+                                    <input type="radio" name="light" value="medium" class="mr-2"> Medium light
+                                </label>
+                                <label
+                                    class="cursor-pointer border border-oasis-green/30 rounded-lg px-4 py-3 bg-white has-checked:bg-oasis-green has-checked:text-white">
+                                    <input type="radio" name="light" value="bright" class="mr-2"> Bright light
+                                </label>
+                            </div>
+                        </fieldset>
+                        <!-- QUESTION 1: SUNLIGHT END -->
+
+                        <!-- QUESTION 2: CARE LEVEL START -->
+                        <fieldset>
+                            <legend class="font-semibold mb-3">2. How much care can you give?</legend>
+                            <div class="grid gap-2">
+                                <label
+                                    class="cursor-pointer border border-oasis-green/30 rounded-lg px-4 py-3 bg-white has-checked:bg-oasis-green has-checked:text-white">
+                                    <input type="radio" name="care" value="easy" class="mr-2" required> Easy (beginner)
+                                </label>
+                                <label
+                                    class="cursor-pointer border border-oasis-green/30 rounded-lg px-4 py-3 bg-white has-checked:bg-oasis-green has-checked:text-white">
+                                    <input type="radio" name="care" value="moderate" class="mr-2"> Moderate
+                                </label>
+                                <label
+                                    class="cursor-pointer border border-oasis-green/30 rounded-lg px-4 py-3 bg-white has-checked:bg-oasis-green has-checked:text-white">
+                                    <input type="radio" name="care" value="expert" class="mr-2"> Expert (love a
+                                    challenge)
+                                </label>
+                            </div>
+                        </fieldset>
+                        <!-- QUESTION 2: CARE LEVEL END -->
+
+                        <!-- QUESTION 3: PET FRIENDLY START -->
+                        <fieldset>
+                            <legend class="font-semibold mb-3">3. Do you have pets at home?</legend>
+                            <div class="grid gap-2">
+                                <label
+                                    class="cursor-pointer border border-oasis-green/30 rounded-lg px-4 py-3 bg-white has-checked:bg-oasis-green has-checked:text-white">
+                                    <input type="radio" name="pets" value="yes" class="mr-2" required> Yes, need
+                                    pet-safe
+                                </label>
+                                <label
+                                    class="cursor-pointer border border-oasis-green/30 rounded-lg px-4 py-3 bg-white has-checked:bg-oasis-green has-checked:text-white">
+                                    <input type="radio" name="pets" value="no" class="mr-2"> No pets
+                                </label>
+                            </div>
+                        </fieldset>
+                        <!-- QUESTION 3: PET FRIENDLY END -->
+
+                    </div>
+
+                    <div class="text-center mt-8">
+                        <button type="submit"
+                            class="bg-oasis-accent text-white px-8 py-3 rounded-full font-medium hover:bg-oasis-dark transition">
+                            <i class="bi bi-search-heart"></i> Find My Plant
+                        </button>
+                    </div>
+                </form>
+
+                <!-- QUIZ RESULT BOX (JavaScript fills this) -->
+                <div id="quiz-result" class="mt-8"></div>
+            </div>
+        </section>
+        <!-- PLANT MATCHMAKER QUIZ END -->
+
+
+        <!-- PHOTO COLLAGE START -->
+        <section class="bg-white py-16 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">A Little Bit of Everything
+                        Green
+                    </h2>
+                    <p class="mt-2">From leafy giants to tiny succulents, there is a plant for every corner.</p>
+                </div>
+
+                <!-- Replace each Placehold.co image below with your own plant photo -->
+                <div class="grid grid-cols-2 md:grid-cols-4 auto-rows-[160px] md:auto-rows-[200px] gap-3">
+                    <div
+                        class="collage-item md:col-span-2 md:row-span-2 col-span-2 row-span-2 rounded-xl overflow-hidden">
+                        <img src="https://Placehold.co/800x800/2d6a4f/ffffff?text=Monstera" alt="Monstera"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="collage-item rounded-xl overflow-hidden">
+                        <img src="https://Placehold.co/400x400/52b788/ffffff?text=Pothos" alt="Pothos"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="collage-item rounded-xl overflow-hidden">
+                        <img src="https://Placehold.co/400x400/d9734e/ffffff?text=Bromeliad" alt="Bromeliad"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="collage-item md:row-span-2 rounded-xl overflow-hidden">
+                        <img src="https://Placehold.co/400x800/1b4332/ffffff?text=Fiddle+Leaf" alt="Fiddle leaf fig"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="collage-item rounded-xl overflow-hidden">
+                        <img src="https://Placehold.co/400x400/74c69d/1b4332?text=Fern" alt="Fern"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="collage-item md:col-span-2 col-span-2 rounded-xl overflow-hidden">
+                        <img src="https://Placehold.co/800x400/95d5b2/1b4332?text=Succulents" alt="Succulents"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="collage-item col-span-2 md:col-span-1 rounded-xl overflow-hidden">
+                        <img src="https://Placehold.co/400x400/40916c/ffffff?text=Snake+Plant" alt="Snake plant"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- PHOTO COLLAGE END -->
+
+
+        <!-- POPULAR HOUSEPLANTS START -->
+        <section class="py-16 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">Popular Houseplants</h2>
+                    <p class="mt-2">Our customers' favourites, loved for good reason.</p>
+                </div>
+
+                <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+                    <!-- PLANT CARD 1 START -->
+                    <article class="plant-card bg-white rounded-2xl shadow overflow-hidden">
+                        <img src="https://Placehold.co/400x300/2d6a4f/ffffff?text=Monstera" alt="Monstera Deliciosa"
+                            class="w-full">
+                        <div class="p-4">
+                            <h3 class="font-heading text-xl font-bold text-oasis-dark">Monstera Deliciosa</h3>
+                            <p class="text-sm mt-1">Big, glossy, split leaves. A true statement plant.</p>
+                            <p class="mt-3 font-semibold text-oasis-accent">$34.00</p>
+                            <a href="product.html"
+                                class="inline-block mt-3 text-oasis-green font-medium hover:text-oasis-accent">View
+                                details <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <!-- PLANT CARD 1 END -->
+
+                    <!-- PLANT CARD 2 START -->
+                    <article class="plant-card bg-white rounded-2xl shadow overflow-hidden">
+                        <img src="https://Placehold.co/400x300/40916c/ffffff?text=Snake+Plant" alt="Snake Plant"
+                            class="w-full">
+                        <div class="p-4">
+                            <h3 class="font-heading text-xl font-bold text-oasis-dark">Snake Plant</h3>
+                            <p class="text-sm mt-1">Tough, upright and perfect for beginners.</p>
+                            <p class="mt-3 font-semibold text-oasis-accent">$22.00</p>
+                            <a href="product.html"
+                                class="inline-block mt-3 text-oasis-green font-medium hover:text-oasis-accent">View
+                                details <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <!-- PLANT CARD 2 END -->
+
+                    <!-- PLANT CARD 3 START -->
+                    <article class="plant-card bg-white rounded-2xl shadow overflow-hidden">
+                        <img src="https://Placehold.co/400x300/52b788/ffffff?text=Spider+Plant" alt="Spider Plant"
+                            class="w-full">
+                        <div class="p-4">
+                            <h3 class="font-heading text-xl font-bold text-oasis-dark">Spider Plant</h3>
+                            <p class="text-sm mt-1">Fast growing and safe for cats and dogs.</p>
+                            <p class="mt-3 font-semibold text-oasis-accent">$18.00</p>
+                            <a href="product.html"
+                                class="inline-block mt-3 text-oasis-green font-medium hover:text-oasis-accent">View
+                                details <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <!-- PLANT CARD 3 END -->
+
+                    <!-- PLANT CARD 4 START -->
+                    <article class="plant-card bg-white rounded-2xl shadow overflow-hidden">
+                        <img src="https://Placehold.co/400x300/1b4332/ffffff?text=Fiddle+Leaf+Fig" alt="Fiddle Leaf Fig"
+                            class="w-full">
+                        <div class="p-4">
+                            <h3 class="font-heading text-xl font-bold text-oasis-dark">Fiddle Leaf Fig</h3>
+                            <p class="text-sm mt-1">A stylish tree for bright, sunny rooms.</p>
+                            <p class="mt-3 font-semibold text-oasis-accent">$48.00</p>
+                            <a href="product.html"
+                                class="inline-block mt-3 text-oasis-green font-medium hover:text-oasis-accent">View
+                                details <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <!-- PLANT CARD 4 END -->
+
+                </div>
+            </div>
+        </section>
+        <!-- POPULAR HOUSEPLANTS END -->
+
+
+        <!-- CURATED COLLECTIONS START -->
+        <section class="bg-oasis-light py-16 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">Curated Collections</h2>
+                    <p class="mt-2">Themed plant sets, picked by our plant experts.</p>
+                </div>
+
+                <div class="grid gap-6 md:grid-cols-3">
+
+                    <!-- COLLECTION 1 START -->
+                    <div class="plant-card bg-white rounded-2xl shadow overflow-hidden">
+                        <img src="https://Placehold.co/500x300/74c69d/1b4332?text=Pet+Friendly+Set"
+                            alt="Pet friendly collection" class="w-full">
+                        <div class="p-5">
+                            <h3 class="font-heading text-xl font-bold text-oasis-dark"><i
+                                    class="bi bi-heart-fill text-oasis-accent"></i> Pet-Friendly Set</h3>
+                            <p class="text-sm mt-2">Three non-toxic plants that are safe around curious pets.</p>
+                        </div>
+                    </div>
+                    <!-- COLLECTION 1 END -->
+
+                    <!-- COLLECTION 2 START -->
+                    <div class="plant-card bg-white rounded-2xl shadow overflow-hidden">
+                        <img src="https://Placehold.co/500x300/2d6a4f/ffffff?text=Low+Light+Set"
+                            alt="Low light collection" class="w-full">
+                        <div class="p-5">
+                            <h3 class="font-heading text-xl font-bold text-oasis-dark"><i
+                                    class="bi bi-moon-stars-fill text-oasis-accent"></i> Low-Light Starter Set</h3>
+                            <p class="text-sm mt-2">Plants that stay happy in shady apartments and offices.</p>
+                        </div>
+                    </div>
+                    <!-- COLLECTION 2 END -->
+
+                    <!-- COLLECTION 3 START -->
+                    <div class="plant-card bg-white rounded-2xl shadow overflow-hidden">
+                        <img src="https://Placehold.co/500x300/52b788/ffffff?text=Air+Purifying+Set"
+                            alt="Air purifying collection" class="w-full">
+                        <div class="p-5">
+                            <h3 class="font-heading text-xl font-bold text-oasis-dark"><i
+                                    class="bi bi-wind text-oasis-accent"></i> Fresh Air Set</h3>
+                            <p class="text-sm mt-2">Leafy plants that brighten the room and help it feel fresh.</p>
+                        </div>
+                    </div>
+                    <!-- COLLECTION 3 END -->
+
+                </div>
+            </div>
+        </section>
+        <!-- CURATED COLLECTIONS END -->
+
+
+        <!-- PLANT CARE GUIDES START -->
+        <section class="py-16 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">Plant Care Guides</h2>
+                    <p class="mt-2">Simple tips to keep your plants thriving.</p>
+                </div>
+
+                <div class="grid gap-6 md:grid-cols-3">
+
+                    <!-- GUIDE 1 START -->
+                    <div class="bg-white rounded-2xl shadow p-6 border-t-4 border-oasis-green">
+                        <i class="bi bi-droplet-half text-4xl text-oasis-green"></i>
+                        <h3 class="font-heading text-xl font-bold text-oasis-dark mt-3">Watering Basics</h3>
+                        <p class="text-sm mt-2">Check the top 2 inches of soil. If it feels dry, water deeply. If it is
+                            damp,
+                            wait a few more days.</p>
+                    </div>
+                    <!-- GUIDE 1 END -->
+
+                    <!-- GUIDE 2 START -->
+                    <div class="bg-white rounded-2xl shadow p-6 border-t-4 border-oasis-accent">
+                        <i class="bi bi-brightness-high text-4xl text-oasis-accent"></i>
+                        <h3 class="font-heading text-xl font-bold text-oasis-dark mt-3">Light Made Simple</h3>
+                        <p class="text-sm mt-2">Bright, indirect light suits most houseplants. Rotate pots every few
+                            weeks so
+                            they grow evenly.</p>
+                    </div>
+                    <!-- GUIDE 2 END -->
+
+                    <!-- GUIDE 3 START -->
+                    <div class="bg-white rounded-2xl shadow p-6 border-t-4 border-oasis-green">
+                        <i class="bi bi-box-seam text-4xl text-oasis-green"></i>
+                        <h3 class="font-heading text-xl font-bold text-oasis-dark mt-3">When to Repot</h3>
+                        <p class="text-sm mt-2">If roots poke out of the drainage holes, move to a pot one size larger,
+                            ideally
+                            in spring.</p>
+                    </div>
+                    <!-- GUIDE 3 END -->
+
+                </div>
+
+                <div class="text-center mt-8">
+                    <a href="contact.html"
+                        class="inline-block border-2 border-oasis-green text-oasis-green px-6 py-3 rounded-full font-medium hover:bg-oasis-green hover:text-white transition">Ask
+                        a Plant Specialist</a>
+                </div>
+            </div>
+        </section>
+        <!-- PLANT CARE GUIDES END -->
+
+
+        <!-- ABOUT BLOOMING OASIS START -->
+        <section class="bg-oasis-dark text-oasis-cream py-16 px-4">
+            <div class="max-w-6xl mx-auto grid gap-8 md:grid-cols-2 items-center">
+                <!-- Replace this placeholder with a photo of your shop or team -->
+                <img src="https://Placehold.co/600x400/52b788/1b4332?text=Our+Greenhouse" alt="Our greenhouse"
+                    class="rounded-2xl w-full">
+                <div>
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold">About Blooming Oasis</h2>
+                    <p class="mt-4 leading-relaxed">Blooming Oasis started with one windowsill and a lot of curiosity.
+                        Today we
+                        grow and ship healthy houseplants with one simple mission: to bring nature indoors and make
+                        every home a
+                        little calmer and greener.</p>
+                    <a href="about.html"
+                        class="inline-block mt-6 bg-oasis-accent text-white px-6 py-3 rounded-full font-medium hover:bg-white hover:text-oasis-dark transition">Meet
+                        Our Team</a>
+                </div>
+            </div>
+        </section>
+        <!-- ABOUT BLOOMING OASIS END -->
+
+
+        <!-- COLLAPSIBLE MEMBERSHIP START -->
+        <section class="py-16 px-4">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark text-center mb-8">Plant Club
+                    Membership
+                </h2>
+
+                <!-- Click this button to open or close the box -->
+                <button id="membership-btn" type="button" aria-expanded="false"
+                    class="w-full flex justify-between items-center bg-oasis-green text-white px-6 py-4 rounded-xl font-medium text-lg hover:bg-oasis-dark transition">
+                    <span><i class="bi bi-stars"></i> See membership benefits</span>
+                    <i id="membership-icon" class="bi bi-chevron-down"></i>
+                </button>
+
+                <!-- This box opens and closes (CSS class: collapse-content) -->
+                <div id="membership-box" class="collapse-content bg-white rounded-b-xl shadow">
+                    <div class="p-6">
+                        <p class="mb-4">Join the Blooming Oasis Plant Club for just <strong>$5 per month</strong> and
+                            enjoy:</p>
+                        <ul class="space-y-2">
+                            <li><i class="bi bi-check-circle-fill text-oasis-green"></i> 10% off every plant order</li>
+                            <li><i class="bi bi-check-circle-fill text-oasis-green"></i> Free shipping on orders over
+                                $30</li>
+                            <li><i class="bi bi-check-circle-fill text-oasis-green"></i> Early access to new collections
+                            </li>
+                            <li><i class="bi bi-check-circle-fill text-oasis-green"></i> Monthly care tips from our
+                                specialists
+                            </li>
+                        </ul>
+                        <a href="contact.html"
+                            class="inline-block mt-5 bg-oasis-accent text-white px-6 py-2 rounded-full font-medium hover:bg-oasis-dark transition">Ask
+                            About Joining</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- COLLAPSIBLE MEMBERSHIP END -->
+
+        <!-- PHASE 2 SECTIONS END HERE -->
+
+    </main>
+    <!-- MAIN CONTENT END -->
+
+
+    <!-- FOOTER START -->
+    <footer class="bg-oasis-dark text-oasis-cream">
+        <div class="max-w-6xl mx-auto px-4 py-10 grid gap-8 md:grid-cols-3">
+
+            <!-- Footer brand -->
+            <div>
+                <h3 class="font-heading text-2xl font-bold mb-3"><i class="bi bi-flower1 text-oasis-accent"></i>
+                    Blooming Oasis</h3>
+                <p class="text-sm leading-relaxed">We help you bring the calm of nature into your home with healthy,
+                    ethically grown plants.</p>
+            </div>
+
+            <!-- Footer quick links -->
+            <div>
+                <h3 class="font-heading text-xl font-bold mb-3">Quick Links</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-oasis-accent">Home</a></li>
+                    <li><a href="product.html" class="hover:text-oasis-accent">Product</a></li>
+                    <li><a href="about.html" class="hover:text-oasis-accent">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-oasis-accent">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer contact info -->
+            <div>
+                <h3 class="font-heading text-xl font-bold mb-3">Get in Touch</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="bi bi-envelope"></i> hello@bloomingoasis.com</li>
+                    <li><i class="bi bi-telephone"></i> +880 1234 567 890</li>
+                    <li><i class="bi bi-geo-alt"></i> 12 Green Lane, Dhaka</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-t border-oasis-green text-center text-sm py-4">
+            &copy; 2026 Blooming Oasis. All rights reserved.
+        </div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <!-- EXTERNAL JAVASCRIPT -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

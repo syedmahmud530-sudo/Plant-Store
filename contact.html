@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blooming Oasis | Contact Us</title>
+
+    <!-- TAILWIND CSS v4 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- BOOTSTRAP ICONS (icons only) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- THEME START -->
+    <style type="text/tailwindcss">
+        @theme {
+      --color-oasis-dark: #1b4332;
+      --color-oasis-green: #2d6a4f;
+      --color-oasis-light: #d8f3dc;
+      --color-oasis-cream: #fbf7ef;
+      --color-oasis-accent: #d9734e;
+      --color-oasis-text: #1f2d26;
+      --font-heading: "Playfair Display", serif;
+      --font-body: "Poppins", sans-serif;
+    }
+  </style>
+    <!-- THEME END -->
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-body bg-oasis-cream text-oasis-text">
+
+    <!-- HEADER START -->
+    <header>
+
+        <!-- TOP BAR START -->
+        <div class="bg-oasis-green text-oasis-cream text-sm">
+            <div class="max-w-6xl mx-auto px-4 py-2 flex flex-col sm:flex-row justify-between items-center gap-1">
+                <span><i class="bi bi-flower2"></i> Bringing nature indoors</span>
+                <span><i class="bi bi-clock"></i> <span id="current-datetime"></span></span>
+            </div>
+        </div>
+        <!-- TOP BAR END -->
+
+        <!-- LOGO BAR START -->
+        <div class="bg-oasis-cream">
+            <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-center md:justify-start">
+                <a href="index.html" class="flex items-center gap-2 text-oasis-dark">
+                    <i class="bi bi-flower1 text-3xl text-oasis-accent"></i>
+                    <span class="font-heading text-3xl font-bold">Blooming Oasis</span>
+                </a>
+            </div>
+        </div>
+        <!-- LOGO BAR END -->
+
+        <!-- NAVBAR START (full width) -->
+        <nav class="bg-oasis-dark text-oasis-cream">
+
+            <!-- Mobile menu button (visible only on small screens) -->
+            <div class="md:hidden flex justify-between items-center px-4 py-3">
+                <span class="font-medium">Menu</span>
+                <button id="menu-btn" type="button" class="text-2xl" aria-label="Toggle menu">
+                    <i id="menu-icon" class="bi bi-list"></i>
+                </button>
+            </div>
+
+            <!-- Menu links -->
+            <ul id="menu" class="hidden md:flex w-full">
+                <li class="md:flex-1">
+                    <a href="index.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">Home</a>
+                </li>
+                <li class="md:flex-1">
+                    <a href="product.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">Product</a>
+                </li>
+                <li class="md:flex-1">
+                    <a href="about.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">About
+                        Us</a>
+                </li>
+                <li class="md:flex-1">
+                    <a href="contact.html"
+                        class="nav-link block text-center py-4 font-medium hover:bg-oasis-green hover:text-white">Contact
+                        Us</a>
+                </li>
+            </ul>
+        </nav>
+        <!-- NAVBAR END -->
+
+    </header>
+    <!-- HEADER END -->
+
+
+    <!-- MAIN CONTENT START -->
+    <main>
+
+        <!-- PAGE BANNER START -->
+        <section class="bg-oasis-light py-14 text-center px-4">
+            <h1 class="font-heading text-4xl md:text-5xl font-bold text-oasis-dark">Contact Us</h1>
+            <p class="mt-3 text-lg">Questions about your plants? We are happy to help.</p>
+        </section>
+        <!-- PAGE BANNER END -->
+
+        <!-- PHASE 5 SECTIONS START HERE -->
+        <!-- EMAIL AND CONTACT FORM SECTION START -->
+        <section class="py-16 px-4">
+            <div class="max-w-6xl mx-auto grid gap-10 md:grid-cols-2 items-start">
+
+                <!-- CONTACT INFO START -->
+                <div>
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">Get in Touch</h2>
+                    <p class="mt-3 leading-relaxed">Have a general question about an order, delivery or our plants? Send
+                        us a
+                        message and our team will reply within one working day.</p>
+
+                    <ul class="mt-6 space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="bi bi-envelope-fill text-2xl text-oasis-accent"></i>
+                            <div>
+                                <p class="font-semibold">Email</p>
+                                <a href="mailto:hello@bloomingoasis.com"
+                                    class="text-oasis-green hover:text-oasis-accent">hello@bloomingoasis.com</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="bi bi-telephone-fill text-2xl text-oasis-accent"></i>
+                            <div>
+                                <p class="font-semibold">Phone</p>
+                                <p>+880 1234 567 890</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="bi bi-geo-alt-fill text-2xl text-oasis-accent"></i>
+                            <div>
+                                <p class="font-semibold">Visit our greenhouse</p>
+                                <p>12 Green Lane, Dhaka</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- CONTACT INFO END -->
+
+                <!-- CONTACT FORM START -->
+                <form id="contact-form" class="bg-white rounded-2xl shadow p-6 md:p-8">
+                    <h3 class="font-heading text-xl font-bold text-oasis-dark mb-4">Send us a message</h3>
+
+                    <label class="block text-sm font-medium mb-1" for="contact-name">Your name</label>
+                    <input id="contact-name" type="text" required
+                        class="w-full border border-oasis-green/30 rounded-lg px-3 py-2 mb-4"
+                        placeholder="e.g. Nadia Akter">
+
+                    <label class="block text-sm font-medium mb-1" for="contact-email">Email address</label>
+                    <input id="contact-email" type="email" required
+                        class="w-full border border-oasis-green/30 rounded-lg px-3 py-2 mb-4"
+                        placeholder="you@example.com">
+
+                    <label class="block text-sm font-medium mb-1" for="contact-subject">Subject</label>
+                    <select id="contact-subject" required
+                        class="w-full border border-oasis-green/30 rounded-lg px-3 py-2 mb-4 bg-white">
+                        <option value="">Choose a subject</option>
+                        <option>Order question</option>
+                        <option>Delivery</option>
+                        <option>Membership</option>
+                        <option>Something else</option>
+                    </select>
+
+                    <label class="block text-sm font-medium mb-1" for="contact-message">Message</label>
+                    <textarea id="contact-message" rows="4" required
+                        class="w-full border border-oasis-green/30 rounded-lg px-3 py-2 mb-5"
+                        placeholder="How can we help?"></textarea>
+
+                    <button type="submit"
+                        class="w-full bg-oasis-green text-white px-6 py-3 rounded-full font-medium hover:bg-oasis-dark transition">
+                        <i class="bi bi-send"></i> Send Message
+                    </button>
+                </form>
+                <!-- CONTACT FORM END -->
+
+            </div>
+        </section>
+        <!-- EMAIL AND CONTACT FORM SECTION END -->
+
+
+        <!-- LIVE CHAT SECTION START -->
+        <section class="bg-oasis-light py-16 px-4">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-8">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">Live Chat with a Plant
+                        Specialist
+                    </h2>
+                    <p class="mt-2">Ask about watering, light, pets or repotting. Try one of the quick questions below.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow overflow-hidden">
+
+                    <!-- CHAT HEADER START -->
+                    <div class="bg-oasis-green text-white px-5 py-4 flex items-center gap-3">
+                        <img src="https://Placehold.co/80x80/d8f3dc/1b4332?text=S" alt="Sadia, Plant Specialist"
+                            class="w-10 h-10 rounded-full">
+                        <div>
+                            <p class="font-semibold leading-tight">Sadia Karim</p>
+                            <p class="text-xs"><i class="bi bi-circle-fill text-green-300 text-[8px]"></i> Plant
+                                Specialist -
+                                Online</p>
+                        </div>
+                    </div>
+                    <!-- CHAT HEADER END -->
+
+                    <!-- CHAT MESSAGES START (JavaScript adds new messages here) -->
+                    <div id="chat-messages" class="h-80 overflow-y-auto p-5 space-y-3 bg-oasis-cream">
+                        <div class="chat-bubble bot">Hi! I am Sadia, your Plant Specialist. How can I help your plants
+                            today?
+                        </div>
+                    </div>
+                    <!-- CHAT MESSAGES END -->
+
+                    <!-- QUICK QUESTIONS START -->
+                    <div class="px-5 pt-4 flex flex-wrap gap-2">
+                        <button type="button"
+                            class="quick-question border border-oasis-green text-oasis-green text-sm px-3 py-1 rounded-full hover:bg-oasis-green hover:text-white transition">How
+                            often to water?</button>
+                        <button type="button"
+                            class="quick-question border border-oasis-green text-oasis-green text-sm px-3 py-1 rounded-full hover:bg-oasis-green hover:text-white transition">Are
+                            plants pet safe?</button>
+                        <button type="button"
+                            class="quick-question border border-oasis-green text-oasis-green text-sm px-3 py-1 rounded-full hover:bg-oasis-green hover:text-white transition">Why
+                            are leaves yellow?</button>
+                    </div>
+                    <!-- QUICK QUESTIONS END -->
+
+                    <!-- CHAT INPUT START -->
+                    <form id="chat-form" class="p-5 flex gap-2">
+                        <input id="chat-input" type="text" required
+                            class="flex-1 border border-oasis-green/30 rounded-full px-4 py-2"
+                            placeholder="Type your plant question..." autocomplete="off">
+                        <button type="submit"
+                            class="bg-oasis-accent text-white px-5 rounded-full hover:bg-oasis-dark transition"
+                            aria-label="Send message">
+                            <i class="bi bi-send-fill"></i>
+                        </button>
+                    </form>
+                    <!-- CHAT INPUT END -->
+
+                </div>
+                <p class="text-center text-xs mt-3">This is a demo chat with automatic sample answers.</p>
+            </div>
+        </section>
+        <!-- LIVE CHAT SECTION END -->
+
+
+        <!-- SOCIAL MEDIA SECTION START -->
+        <section class="py-16 px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-oasis-dark">Follow Our Green Life</h2>
+                    <p class="mt-2">Daily plant care tips and behind-the-scenes glimpses from our greenhouse.</p>
+                </div>
+
+                <!-- All links below open in a new tab (target="_blank") -->
+                <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+                    <!-- INSTAGRAM CARD START -->
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+                        class="plant-card block bg-white rounded-2xl shadow p-6 border-t-4 border-oasis-accent">
+                        <i class="bi bi-instagram text-4xl text-oasis-accent"></i>
+                        <h3 class="font-heading text-xl font-bold text-oasis-dark mt-3">Instagram</h3>
+                        <p class="text-sm mt-2">Behind the scenes: a peek inside our greenhouse every morning.</p>
+                    </a>
+                    <!-- INSTAGRAM CARD END -->
+
+                    <!-- FACEBOOK CARD START -->
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"
+                        class="plant-card block bg-white rounded-2xl shadow p-6 border-t-4 border-oasis-green">
+                        <i class="bi bi-facebook text-4xl text-oasis-green"></i>
+                        <h3 class="font-heading text-xl font-bold text-oasis-dark mt-3">Facebook</h3>
+                        <p class="text-sm mt-2">Join our plant parent community and swap care tips.</p>
+                    </a>
+                    <!-- FACEBOOK CARD END -->
+
+                    <!-- YOUTUBE CARD START -->
+                    <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"
+                        class="plant-card block bg-white rounded-2xl shadow p-6 border-t-4 border-oasis-accent">
+                        <i class="bi bi-youtube text-4xl text-oasis-accent"></i>
+                        <h3 class="font-heading text-xl font-bold text-oasis-dark mt-3">YouTube</h3>
+                        <p class="text-sm mt-2">Watch repotting tutorials and plant care how-to videos.</p>
+                    </a>
+                    <!-- YOUTUBE CARD END -->
+
+                    <!-- TIKTOK CARD START -->
+                    <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer"
+                        class="plant-card block bg-white rounded-2xl shadow p-6 border-t-4 border-oasis-green">
+                        <i class="bi bi-tiktok text-4xl text-oasis-green"></i>
+                        <h3 class="font-heading text-xl font-bold text-oasis-dark mt-3">TikTok</h3>
+                        <p class="text-sm mt-2">Quick 30-second plant tips and satisfying unboxing clips.</p>
+                    </a>
+                    <!-- TIKTOK CARD END -->
+
+                </div>
+            </div>
+        </section>
+        <!-- SOCIAL MEDIA SECTION END -->
+
+
+        <!-- CONFIRMATION POPUP START (hidden until the form is sent) -->
+        <div id="confirm-popup" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4"
+            role="dialog" aria-modal="true" aria-labelledby="popup-title">
+            <div class="popup-box bg-white rounded-2xl shadow-xl max-w-md w-full p-8 text-center">
+                <i class="bi bi-check-circle-fill text-6xl text-oasis-green"></i>
+                <h3 id="popup-title" class="font-heading text-2xl font-bold text-oasis-dark mt-3">Message Sent!</h3>
+                <p id="popup-text" class="mt-2">Thank you. We will reply soon.</p>
+                <button id="popup-close" type="button"
+                    class="mt-6 bg-oasis-green text-white px-8 py-2 rounded-full font-medium hover:bg-oasis-dark transition">Close</button>
+            </div>
+        </div>
+        <!-- CONFIRMATION POPUP END -->
+
+        <!-- PHASE 5 SECTIONS END HERE -->
+
+    </main>
+    <!-- MAIN CONTENT END -->
+
+
+    <!-- FOOTER START -->
+    <footer class="bg-oasis-dark text-oasis-cream">
+        <div class="max-w-6xl mx-auto px-4 py-10 grid gap-8 md:grid-cols-3">
+
+            <!-- Footer brand -->
+            <div>
+                <h3 class="font-heading text-2xl font-bold mb-3"><i class="bi bi-flower1 text-oasis-accent"></i>
+                    Blooming Oasis</h3>
+                <p class="text-sm leading-relaxed">We help you bring the calm of nature into your home with healthy,
+                    ethically grown plants.</p>
+            </div>
+
+            <!-- Footer quick links -->
+            <div>
+                <h3 class="font-heading text-xl font-bold mb-3">Quick Links</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="hover:text-oasis-accent">Home</a></li>
+                    <li><a href="product.html" class="hover:text-oasis-accent">Product</a></li>
+                    <li><a href="about.html" class="hover:text-oasis-accent">About Us</a></li>
+                    <li><a href="contact.html" class="hover:text-oasis-accent">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer contact info -->
+            <div>
+                <h3 class="font-heading text-xl font-bold mb-3">Get in Touch</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="bi bi-envelope"></i> hello@bloomingoasis.com</li>
+                    <li><i class="bi bi-telephone"></i> +880 1234 567 890</li>
+                    <li><i class="bi bi-geo-alt"></i> 12 Green Lane, Dhaka</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-t border-oasis-green text-center text-sm py-4">
+            &copy; 2026 Blooming Oasis. All rights reserved.
+        </div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <!-- EXTERNAL JAVASCRIPT -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
