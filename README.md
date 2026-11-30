@@ -1,2 +1,0 @@
-# Plant-Store
-professional portfolio
